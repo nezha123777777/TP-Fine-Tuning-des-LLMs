@@ -1,0 +1,27 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Training outputs and model weights
+sorties_qwen_lora/
+checkpoints/
+adaptateur/
+modele_fusionne/
+resultats_*.json
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Operating-system files
+.DS_Store
+Thumbs.db
